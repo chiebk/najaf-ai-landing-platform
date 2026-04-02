@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-error": "#450900",
+              "surface-dim": "#0e0e0e",
+              "primary-fixed": "#9dff00",
+              "on-background": "#ffffff",
+              "error-container": "#b92902",
+              "on-primary": "#3c6700",
+              "secondary-fixed": "#e3e3dc",
+              "surface-tint": "#dcffb2",
+              "primary": "#dcffb2",
+              "on-primary-container": "#375d00",
+              "on-surface": "#ffffff",
+              "primary-container": "#9dff00",
+              "surface": "#0e0e0e",
+              "background": "#0e0e0e",
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      body { background-color: #000000; color: #ffffff; }
+      .glass-card { background: rgba(38, 38, 38, 0.6); backdrop-filter: blur(20px); }
+    </style>
+</head>
+<body class="font-body">
+<nav class="fixed top-0 w-full z-50 bg-[#000000]/60 backdrop-blur-xl">
+<div class="flex justify-between items-center px-12 py-6 max-w-[1440px] mx-auto font-['Manrope']">
+<div class="text-2xl font-black text-white">najaf.ai</div>
+<div class="hidden md:flex gap-10">
+<a class="text-[#9DFF00] font-bold" href="#">Features</a>
+<a class="text-[#ababab]" href="#">Benefits</a>
+<a class="text-[#ababab]" href="#">Why Us</a>
+</div>
+<button class="bg-primary-container text-on-primary-fixed px-8 py-3 rounded-full font-bold">Contact</button>
+</div>
+</nav>
+<main class="pt-48 pb-20 text-center">
+<h1 class="font-headline text-5xl md:text-8xl font-extrabold mb-8 leading-tight">
+                    AI that builds your product,<br/>
+<span class="text-transparent bg-clip-text bg-gradient-to-br from-primary to-primary-container">front to back.</span>
+</h1>
+<p class="text-lg text-[#ababab] max-w-2xl mx-auto mb-12">All-in-one platform for designing, building, and launching products.</p>
+<div class="flex justify-center gap-4">
+<button class="bg-primary-container text-on-primary-fixed px-10 py-5 rounded-full font-bold">Free template</button>
+<button class="px-10 py-5 rounded-full font-bold border border-primary/40 text-primary">Watch Demo</button>
+</div>
+</main>
+</body></html>
